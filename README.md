@@ -1,8 +1,8 @@
-# Echo 2.0 (mobile)
+# Leo (formerly Echo 2.0)
 
-Paul's Echo assistant for Android. It thinks with Google Gemini, and speech recognition and text-to-speech run natively on the phone.
+Reno's Leo assistant for Android, with the RENALDI BOSCO lion emblem. It calls him "Sir" and wakes to "Hey Leo". (The Echo programming language is a separate project and keeps its name.) It thinks with Google Gemini, and speech recognition and text-to-speech run natively on the phone.
 
-**Download:** https://github.com/renaldibosco/echo/releases/latest/download/Echo.apk
+**Download:** https://github.com/renaldibosco/echo/releases/latest/download/Echo.apk (the file keeps its old name; the app inside is Leo)
 
 ## What it can do
 - **Talk:** tap the orb, type, use the home-screen widget, say "Hey Echo" (in the app or with the screen off), or long-press Home once Echo is your assistant
